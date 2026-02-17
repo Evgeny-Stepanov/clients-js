@@ -99,7 +99,7 @@ function validateForm(formSelector) {
 			}
 
 			storage.setItem("online", userNameFromStorage);
-			window.location.assign("/app.html");
+			window.location.assign("app.html");
 		} else {
 			showNotification(".notification", "Неверный пароль", "error");
 		}

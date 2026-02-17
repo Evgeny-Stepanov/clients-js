@@ -1,3 +1,3 @@
 if (localStorage.getItem("online")) {
-	window.location.assign("/app.html");
+	window.location.assign("app.html");
 }

@@ -77,7 +77,7 @@ function logout(triggerButton) {
 		const storage = getOnlineUserStorage();
 
 		storage.removeItem("online");
-		window.location.assign("/index.html");
+		window.location.assign("index.html");
 	});
 }
 
